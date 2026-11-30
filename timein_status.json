@@ -1,9 +1,9 @@
 {
   "timein": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "status": "skipped",
-    "message": "Weekend (Saturday)",
-    "timestamp": "2026-11-28 08:49:34",
+    "message": "Time-In window closed at 09:20 - not marking at 10:45",
+    "timestamp": "2026-11-30 10:45:55",
     "action_origin": "bot"
   },
   "timeout": {
