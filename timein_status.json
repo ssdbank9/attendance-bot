@@ -1,11 +1,11 @@
 {
   "timein": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "status": "success",
-    "message": "Time-In marked at 08:52:57",
-    "timestamp": "2026-12-01 08:52:57",
+    "message": "Time-In marked at 08:51:48",
+    "timestamp": "2026-12-02 08:51:48",
     "action_origin": "bot",
-    "action_time": "08:52:57"
+    "action_time": "08:51:48"
   },
   "timeout": {
     "date": "2026-12-01",
