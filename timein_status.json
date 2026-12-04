@@ -7,11 +7,10 @@
     "action_origin": "bot"
   },
   "timeout": {
-    "date": "2026-12-03",
-    "status": "success",
-    "message": "Time-Out marked at 21:42:09",
-    "timestamp": "2026-12-03 21:42:09",
-    "action_origin": "bot",
-    "action_time": "21:42:09"
+    "date": "2026-12-04",
+    "status": "skipped",
+    "message": "Cannot Time-Out: no Time-In recorded today 04-Dec-2026",
+    "timestamp": "2026-12-04 20:03:10",
+    "action_origin": "bot"
   }
 }
