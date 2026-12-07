@@ -1,16 +1,16 @@
 {
   "timein": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "skipped",
-    "message": "Weekend (Sunday)",
-    "timestamp": "2026-12-06 08:56:34",
+    "message": "Time-In window closed at 09:20 - not marking at 19:33",
+    "timestamp": "2026-12-07 19:33:10",
     "action_origin": "bot"
   },
   "timeout": {
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "status": "skipped",
-    "message": "Weekend (Saturday)",
-    "timestamp": "2026-12-05 20:00:08",
+    "message": "Cannot Time-Out: no Time-In recorded today 07-Dec-2026",
+    "timestamp": "2026-12-07 19:33:10",
     "action_origin": "bot"
   }
 }
