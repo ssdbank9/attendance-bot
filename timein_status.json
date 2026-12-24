@@ -1,11 +1,10 @@
 {
   "timein": {
-    "date": "2026-12-24",
-    "status": "success",
-    "message": "Time-In marked at 21:51:00 (completed by recheck)",
-    "timestamp": "2026-12-24 21:51:06",
-    "action_origin": "bot",
-    "action_time": "21:51:00"
+    "date": "2026-12-25",
+    "status": "skipped",
+    "message": "Holiday: Quaid-e-Azam Day / Christmas",
+    "timestamp": "2026-12-25 02:54:46",
+    "action_origin": "bot"
   },
   "timeout": {
     "date": "2026-12-24",
