@@ -9,9 +9,10 @@
   },
   "timeout": {
     "date": "2026-12-24",
-    "status": "skipped",
-    "message": "Cannot Time-Out: no Time-In recorded today 24-Dec-2026",
-    "timestamp": "2026-12-24 20:00:09",
-    "action_origin": "bot"
+    "status": "success",
+    "message": "Time-Out marked at 21:58:34",
+    "timestamp": "2026-12-24 21:58:34",
+    "action_origin": "bot",
+    "action_time": "21:58:34"
   }
 }
