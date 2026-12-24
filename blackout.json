@@ -21,9 +21,7 @@
     }
   ],
   "ranges": [],
-  "working_weekends": [
-    "2026-12-26"
-  ],
+  "working_weekends": [],
   "wfh": [
     {
       "date": "2026-09-07",
