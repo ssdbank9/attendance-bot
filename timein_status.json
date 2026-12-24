@@ -1,18 +1,16 @@
 {
   "timein": {
-    "date": "2026-12-23",
-    "status": "success",
-    "message": "Time-In marked at 08:57:44",
-    "timestamp": "2026-12-23 08:57:44",
-    "action_origin": "bot",
-    "action_time": "08:57:44"
+    "date": "2026-12-24",
+    "status": "failed",
+    "message": "Time-In FAILED after 3 attempts",
+    "timestamp": "2026-12-24 09:15:27",
+    "action_origin": "bot"
   },
   "timeout": {
-    "date": "2026-12-23",
-    "status": "success",
-    "message": "Time-Out marked at 22:16:00 (completed by recheck)",
-    "timestamp": "2026-12-23 22:16:29",
-    "action_origin": "bot",
-    "action_time": "22:16:00"
+    "date": "2026-12-24",
+    "status": "skipped",
+    "message": "Cannot Time-Out: no Time-In recorded today 24-Dec-2026",
+    "timestamp": "2026-12-24 16:18:40",
+    "action_origin": "bot"
   }
 }
