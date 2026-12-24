@@ -18,6 +18,13 @@
       "leave_type": "casual",
       "days": 1.0,
       "added": "2026-11-05 08:51"
+    },
+    {
+      "date": "2026-12-28",
+      "reason": "Earned Leave",
+      "leave_type": "earned",
+      "days": 1.0,
+      "added": "2026-12-24 21:54"
     }
   ],
   "ranges": [],
