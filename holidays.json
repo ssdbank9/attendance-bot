@@ -85,7 +85,7 @@
       "date": "2026-12-25",
       "label": "Quaid-e-Azam Day / Christmas",
       "confirmed": true,
-      "disabled": true
+      "disabled": false
     },
     {
       "date": "2026-12-26",
