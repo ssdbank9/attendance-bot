@@ -1,10 +1,11 @@
 {
   "timein": {
     "date": "2026-12-24",
-    "status": "failed",
-    "message": "Time-In FAILED after 3 attempts",
-    "timestamp": "2026-12-24 09:15:27",
-    "action_origin": "bot"
+    "status": "success",
+    "message": "Time-In marked at 21:51:00 (completed by recheck)",
+    "timestamp": "2026-12-24 21:51:06",
+    "action_origin": "bot",
+    "action_time": "21:51:00"
   },
   "timeout": {
     "date": "2026-12-24",
