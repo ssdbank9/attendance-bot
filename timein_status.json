@@ -7,11 +7,10 @@
     "action_origin": "bot"
   },
   "timeout": {
-    "date": "2026-12-24",
-    "status": "success",
-    "message": "Time-Out marked at 21:58:34",
-    "timestamp": "2026-12-24 21:58:34",
-    "action_origin": "bot",
-    "action_time": "21:58:34"
+    "date": "2026-12-25",
+    "status": "skipped",
+    "message": "Holiday: Quaid-e-Azam Day / Christmas",
+    "timestamp": "2026-12-25 16:56:08",
+    "action_origin": "bot"
   }
 }
