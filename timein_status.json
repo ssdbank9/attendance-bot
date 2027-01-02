@@ -1,11 +1,10 @@
 {
   "timein": {
-    "date": "2027-01-01",
-    "status": "success",
-    "message": "Time-In marked at 08:51:22",
-    "timestamp": "2027-01-01 08:51:22",
-    "action_origin": "bot",
-    "action_time": "08:51:22"
+    "date": "2027-01-02",
+    "status": "skipped",
+    "message": "Weekend (Saturday)",
+    "timestamp": "2027-01-02 08:47:50",
+    "action_origin": "bot"
   },
   "timeout": {
     "date": "2027-01-01",
